@@ -8,15 +8,6 @@ The framework is built using Java and follows the Page Object Model (POM) design
 
 ---
 
-## Framework Structure
-
-```
-src/test/java/pages/
-│
-├── LoginPage.java
-├── HomePage.java
-```
-
 ### Page Classes Description
 
 **LoginPage.java**
@@ -77,5 +68,3 @@ Benefits:
 
 Mohamed Khalid
 Software Test Engineer
-
-GitHub: https://github.com/your-username
